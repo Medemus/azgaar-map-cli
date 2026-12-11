@@ -1,0 +1,3148 @@
+[
+  {
+    "name": "Burgs.rename",
+    "signature": "Burgs.rename(burgId: number, name: string)",
+    "description": "Rename a burg; its label text follows the name",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.setPopulation",
+    "signature": "Burgs.setPopulation(burgId: number, people: number)",
+    "description": "Set a burg's population as shown in the Burg Editor, in people",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "people",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.setGroup",
+    "signature": "Burgs.setGroup(burgId: number, group: string)",
+    "description": "Move a burg to an existing burg group",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "group",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.setType",
+    "signature": "Burgs.setType(burgId: number, type: string)",
+    "description": "Set a burg's culture type, which is about geography, not rank",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.setBuilding",
+    "signature": "Burgs.setBuilding(burgId: number, building: string, present: boolean)",
+    "description": "Turn one of a burg's buildings on or off: citadel, plaza, shanty, temple or walls",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "building",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "present",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.setCulture",
+    "signature": "Burgs.setCulture(burgId: number, cultureId: number)",
+    "description": "Set the culture of a burg's people",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.setPort",
+    "signature": "Burgs.setPort(burgId: number, port: boolean)",
+    "description": "Make a burg a port on the water body it faces or drains to, or stop it being one",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "port",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.setCapital",
+    "signature": "Burgs.setCapital(burgId: number)",
+    "description": "Make a burg the capital of the state it is in; the old capital becomes an ordinary burg. Kept in the history",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.move",
+    "signature": "Burgs.move(burgId: number, x: number, y: number)",
+    "description": "Move a burg to a free land cell at a map point; a capital stays inside its state or province. A port trades by the water at its new place, if any",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.add",
+    "signature": "Burgs.add(x: number, y: number)",
+    "description": "Found a burg on a free land cell at a map point; returns its id",
+    "parameters": [
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.remove",
+    "signature": "Burgs.remove(burgId: number)",
+    "description": "Remove a burg that is neither a capital nor a market center",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.setAdjustments",
+    "signature": "Burgs.setAdjustments(burgId: number, adjustments: { name: string; value: number }[])",
+    "description": "Set adjustments: named amounts a day besides trade in the map's currency, e.g. [{ name: \"Rents\", value: 12 }], negative for debts or upkeep. They replace its lines and take effect when production is regenerated",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "adjustments",
+        "type": "{ name: string; value: number }[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.setLocked",
+    "signature": "Burgs.setLocked(burgId: number, locked: boolean)",
+    "description": "Lock a burg so regeneration keeps it, or unlock it",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "locked",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Burgs.setLink",
+    "signature": "Burgs.setLink(burgId: number, url: string)",
+    "description": "Set the URL of a burg's map preview: a generator link or an image. Empty restores the default preview",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "url",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.rename",
+    "signature": "States.rename(stateId: number, name: string)",
+    "description": "Rename a state; a custom full name or label keeps its pattern when the old name stands in it as a whole word",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.recolor",
+    "signature": "States.recolor(stateId: number, color: string)",
+    "description": "Set a state's color",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "color",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setFullName",
+    "signature": "States.setFullName(stateId: number, fullName: string)",
+    "description": "Set a state's full name, such as \"Grand Duchy of Orwin\"",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "fullName",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setForm",
+    "signature": "States.setForm(stateId: number, formName: string, form?: string)",
+    "description": "Set a state's form name, such as Kingdom or Free City; empty clears it. Its government (Monarchy, Republic, Union, Theocracy or Anarchy) follows a listed name, or `form` for a custom one. The full name is rebuilt",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "formName",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "form",
+        "type": "string",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "States.setCulture",
+    "signature": "States.setCulture(stateId: number, cultureId: number)",
+    "description": "Set a state's dominant culture",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setType",
+    "signature": "States.setType(stateId: number, type: string)",
+    "description": "Set a state's type, which steers its expansion: Generic, Hunting, Highland, River, Lake, Naval or Nomadic",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setExpansionism",
+    "signature": "States.setExpansionism(stateId: number, expansionism: number)",
+    "description": "Set how strongly a state expands when states are recalculated, from 0 to 99",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "expansionism",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setRelation",
+    "signature": "States.setRelation(stateId: number, otherId: number, relation: string)",
+    "description": "Set a state's relation towards another; the other takes the inverse. A war, alliance or vassalage follows it",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "otherId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "relation",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.recalculate",
+    "signature": "States.recalculate()",
+    "description": "Redraw state borders from their capitals, types and expansionism; provinces are regenerated",
+    "parameters": []
+  },
+  {
+    "name": "States.merge",
+    "signature": "States.merge(rulingStateId: number, stateIds: number[], asProvinces = false)",
+    "description": "Merge states into a ruling one, which takes their lands, burgs, provinces and regiments. With `asProvinces`, each merged state becomes one province of the ruling state instead of keeping its own provinces",
+    "parameters": [
+      {
+        "name": "rulingStateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "stateIds",
+        "type": "number[]",
+        "required": true
+      },
+      {
+        "name": "asProvinces",
+        "type": "boolean",
+        "required": false,
+        "defaultExpression": "false"
+      }
+    ]
+  },
+  {
+    "name": "States.add",
+    "signature": "States.add(x: number, y: number)",
+    "description": "Found a state at a map point with the burg there, or a new one, as its capital. It owns only that cell. Returns its id",
+    "parameters": [
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.remove",
+    "signature": "States.remove(stateId: number)",
+    "description": "Remove a state with its provinces; its lands and burgs become neutral",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setTaxes",
+    "signature": "States.setTaxes(stateId: number, salesTax: number, pollTax: number)",
+    "description": "Set a state's sales tax (0 to 1, on deals it sells) and poll tax (per person); they take effect when production is regenerated",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "salesTax",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "pollTax",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setMarketFee",
+    "signature": "States.setMarketFee(stateId: number, fee: number)",
+    "description": "Set the license fee a day per market centered in the state, in the map's currency; takes effect when production is regenerated",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "fee",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setCorruption",
+    "signature": "States.setCorruption(stateId: number, percent: number)",
+    "description": "Set the percent of each expense officials pocket, 0–100; takes effect when production is regenerated",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "percent",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setBudget",
+    "signature": "States.setBudget(stateId: number, expenses: Partial<Record<Expense, number>>)",
+    "description": "Set expenses in whole percents of taxes, 0–100 each; over 100 in total runs the treasury into debt. Takes effect when production is regenerated",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "expenses",
+        "type": "Partial<Record<Expense, number>>",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setAdjustments",
+    "signature": "States.setAdjustments(stateId: number, adjustments: { name: string; value: number }[])",
+    "description": "Set adjustments: named amounts a day besides taxes in the map's currency, e.g. [{ name: \"Tribute\", value: 40 }], negative for debts or tribute paid. They replace its lines and take effect when production is regenerated",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "adjustments",
+        "type": "{ name: string; value: number }[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setLocked",
+    "signature": "States.setLocked(stateId: number, locked: boolean)",
+    "description": "Lock a state so regeneration keeps it, or unlock it",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "locked",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setCells",
+    "signature": "States.setCells(stateId: number, cellIds: number[])",
+    "description": "Give land cells to a state, or to neutral lands with id 0, with their burgs. Provinces follow: a province wholly taken changes owner, a split one is divided",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "cellIds",
+        "type": "number[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "States.setPopulation",
+    "signature": "States.setPopulation(stateId: number, rural: number, urban: number)",
+    "description": "Set a state's rural and urban population, in people: its cells and burgs scale to the totals",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "rural",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "urban",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.rename",
+    "signature": "Provinces.rename(provinceId: number, name: string)",
+    "description": "Rename a province; a custom full name or label keeps its pattern when the old name stands in it as a whole word",
+    "parameters": [
+      {
+        "name": "provinceId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.recolor",
+    "signature": "Provinces.recolor(provinceId: number, color: string)",
+    "description": "Set a province's color",
+    "parameters": [
+      {
+        "name": "provinceId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "color",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.setFullName",
+    "signature": "Provinces.setFullName(provinceId: number, fullName: string)",
+    "description": "Set a province's full name, such as \"County of Vel\"",
+    "parameters": [
+      {
+        "name": "provinceId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "fullName",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.setForm",
+    "signature": "Provinces.setForm(provinceId: number, formName: string)",
+    "description": "Set a province's form, such as County or Duchy; empty clears it. The full name is rebuilt from it",
+    "parameters": [
+      {
+        "name": "provinceId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "formName",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.setCapital",
+    "signature": "Provinces.setCapital(provinceId: number, burgId: number)",
+    "description": "Make a burg inside a province its capital",
+    "parameters": [
+      {
+        "name": "provinceId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.setState",
+    "signature": "Provinces.setState(provinceId: number, stateId: number)",
+    "description": "Give a province, with its lands and burgs, to another state",
+    "parameters": [
+      {
+        "name": "provinceId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.add",
+    "signature": "Provinces.add(x: number, y: number)",
+    "description": "Found a province at a map point inside a state, with the cell and its neighbors in that state. Returns its id",
+    "parameters": [
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.declareIndependence",
+    "signature": "Provinces.declareIndependence(provinceId: number)",
+    "description": "Turn a province with a burg into a new state that takes its lands and burgs. Returns the state id",
+    "parameters": [
+      {
+        "name": "provinceId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.remove",
+    "signature": "Provinces.remove(provinceId: number)",
+    "description": "Remove a province; its lands stay with the state",
+    "parameters": [
+      {
+        "name": "provinceId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.merge",
+    "signature": "Provinces.merge(primaryId: number, provinceIds: number[])",
+    "description": "Merge provinces of one state into a primary one, which takes their lands and burgs",
+    "parameters": [
+      {
+        "name": "primaryId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "provinceIds",
+        "type": "number[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.setPopulation",
+    "signature": "Provinces.setPopulation(provinceId: number, rural: number, urban: number)",
+    "description": "Set a province's rural and urban population, in people: its cells and burgs scale to the totals",
+    "parameters": [
+      {
+        "name": "provinceId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "rural",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "urban",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.setLocked",
+    "signature": "Provinces.setLocked(provinceId: number, locked: boolean)",
+    "description": "Lock a province so regeneration keeps it, or unlock it",
+    "parameters": [
+      {
+        "name": "provinceId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "locked",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Provinces.setCells",
+    "signature": "Provinces.setCells(provinceId: number, cellIds: number[])",
+    "description": "Give land cells of the province's state to a province; another province's center cannot move",
+    "parameters": [
+      {
+        "name": "provinceId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "cellIds",
+        "type": "number[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.rename",
+    "signature": "Cultures.rename(cultureId: number, name: string)",
+    "description": "Rename a culture; its code is recomputed",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.recolor",
+    "signature": "Cultures.recolor(cultureId: number, color: string)",
+    "description": "Set a culture's color",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "color",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.setType",
+    "signature": "Cultures.setType(cultureId: number, type: string)",
+    "description": "Set a culture's type: Generic, Hunting, Highland, River, Lake, Naval or Nomadic",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.setBase",
+    "signature": "Cultures.setBase(cultureId: number, baseId: string)",
+    "description": "Set the name base a culture takes its names from, by the base's id",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "baseId",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.setExpansionism",
+    "signature": "Cultures.setExpansionism(cultureId: number, expansionism: number)",
+    "description": "Set how strongly a culture expands when cultures are recalculated, from 0 to 99",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "expansionism",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.setDevelopment",
+    "signature": "Cultures.setDevelopment(cultureId: number, development: number)",
+    "description": "Set a culture's development at its center, a whole number from 1 to 100; takes effect when development is regenerated",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "development",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.recalculate",
+    "signature": "Cultures.recalculate()",
+    "description": "Redraw culture borders from their centers, types and expansionism; burgs take their cell's culture",
+    "parameters": []
+  },
+  {
+    "name": "Cultures.add",
+    "signature": "Cultures.add(x: number, y: number)",
+    "description": "Found a culture centered at a map point; it takes land when cultures are recalculated. Returns its id",
+    "parameters": [
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.remove",
+    "signature": "Cultures.remove(cultureId: number)",
+    "description": "Remove a culture; its lands, burgs, states and religions fall to the wildlands",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.setEmblemShape",
+    "signature": "Cultures.setEmblemShape(cultureId: number, shape: string)",
+    "description": "Set a culture's emblem shape; emblems of its states, provinces and burgs take it, except icon emblems",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "shape",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.setLocked",
+    "signature": "Cultures.setLocked(cultureId: number, locked: boolean)",
+    "description": "Lock a culture so regeneration keeps it, or unlock it",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "locked",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.setOrigins",
+    "signature": "Cultures.setOrigins(cultureId: number, originIds: number[])",
+    "description": "Set a culture's origins, as the Hierarchy tree does: the first is primary (0 = top level), the rest secondary",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "originIds",
+        "type": "number[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.setCode",
+    "signature": "Cultures.setCode(cultureId: number, code: string)",
+    "description": "Set a culture's short code, 1 to 3 characters",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "code",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.moveCenter",
+    "signature": "Cultures.moveCenter(cultureId: number, x: number, y: number)",
+    "description": "Move a culture's center to a land cell at a map point; it takes effect when cultures are recalculated",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.setCells",
+    "signature": "Cultures.setCells(cultureId: number, cellIds: number[])",
+    "description": "Give land cells to a culture, or to the wildlands with id 0; burgs there take it too",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "cellIds",
+        "type": "number[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Cultures.setPopulation",
+    "signature": "Cultures.setPopulation(cultureId: number, rural: number, urban: number)",
+    "description": "Set a culture's rural and urban population, in people: its cells and burgs scale to the totals",
+    "parameters": [
+      {
+        "name": "cultureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "rural",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "urban",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Development.setCells",
+    "signature": "Development.setCells(level: number, cells: readonly number[])",
+    "description": "Set the development of peopled land cells, a whole number from 0 to 100: 0 is none. Empty land and water are skipped",
+    "parameters": [
+      {
+        "name": "level",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "cells",
+        "type": "readonly number[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Development.generate",
+    "signature": "Development.generate()",
+    "description": "Make development again from the cultures and land; custom levels are lost",
+    "parameters": []
+  },
+  {
+    "name": "Religions.rename",
+    "signature": "Religions.rename(religionId: number, name: string)",
+    "description": "Rename a religion; its code is recomputed",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.recolor",
+    "signature": "Religions.recolor(religionId: number, color: string)",
+    "description": "Set a religion's color",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "color",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.setDeity",
+    "signature": "Religions.setDeity(religionId: number, deity: string)",
+    "description": "Set the deity a religion worships; empty clears it",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "deity",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.setType",
+    "signature": "Religions.setType(religionId: number, type: string)",
+    "description": "Set a religion's type: Folk, Organized, Cult or Heresy",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.setForm",
+    "signature": "Religions.setForm(religionId: number, form: string)",
+    "description": "Set a religion's form, a free label such as Polytheism or Dualism",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "form",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.setExpansion",
+    "signature": "Religions.setExpansion(religionId: number, expansion: string)",
+    "description": "Set how far a religion may expand: global, state or culture",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "expansion",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.setExpansionism",
+    "signature": "Religions.setExpansionism(religionId: number, expansionism: number)",
+    "description": "Set how strongly a religion expands when religions are recalculated, from 0 to 99",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "expansionism",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.recalculate",
+    "signature": "Religions.recalculate()",
+    "description": "Redraw religion borders from their centers, expansion and expansionism",
+    "parameters": []
+  },
+  {
+    "name": "Religions.add",
+    "signature": "Religions.add(x: number, y: number)",
+    "description": "Found a religion centered at a map point, its type and name drawn from the local culture and faith. Returns its id",
+    "parameters": [
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.remove",
+    "signature": "Religions.remove(religionId: number)",
+    "description": "Remove a religion; its believers lose their faith",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.setLocked",
+    "signature": "Religions.setLocked(religionId: number, locked: boolean)",
+    "description": "Lock a religion so regeneration keeps it, or unlock it",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "locked",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.setOrigins",
+    "signature": "Religions.setOrigins(religionId: number, originIds: number[])",
+    "description": "Set a religion's origins, as the Hierarchy tree does: the first is primary (0 = top level), the rest secondary",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "originIds",
+        "type": "number[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.setCode",
+    "signature": "Religions.setCode(religionId: number, code: string)",
+    "description": "Set a religion's short code, 1 to 3 characters",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "code",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.moveCenter",
+    "signature": "Religions.moveCenter(religionId: number, x: number, y: number)",
+    "description": "Move a religion's center to a land cell at a map point; it takes effect when religions are recalculated",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.setCells",
+    "signature": "Religions.setCells(religionId: number, cellIds: number[])",
+    "description": "Give land cells to a religion, or to no religion with id 0",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "cellIds",
+        "type": "number[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Religions.setPopulation",
+    "signature": "Religions.setPopulation(religionId: number, rural: number, urban: number)",
+    "description": "Set a religion's rural and urban population, in people: its cells and burgs scale to the totals",
+    "parameters": [
+      {
+        "name": "religionId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "rural",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "urban",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Biomes.rename",
+    "signature": "Biomes.rename(biomeId: number, name: string)",
+    "description": "Rename a biome",
+    "parameters": [
+      {
+        "name": "biomeId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Biomes.recolor",
+    "signature": "Biomes.recolor(biomeId: number, color: string)",
+    "description": "Set a biome's color",
+    "parameters": [
+      {
+        "name": "biomeId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "color",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Biomes.setHabitability",
+    "signature": "Biomes.setHabitability(biomeId: number, percent: number)",
+    "description": "Set a biome's habitability, in percent",
+    "parameters": [
+      {
+        "name": "biomeId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "percent",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Biomes.setDevelopment",
+    "signature": "Biomes.setDevelopment(biomeId: number, development: number)",
+    "description": "Set what a biome adds to its people's development, a whole number of points from -50 to 50, negative for harsh lands; takes effect when development is regenerated",
+    "parameters": [
+      {
+        "name": "biomeId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "development",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Biomes.add",
+    "signature": "Biomes.add(name: string, color: string, habitability: number)",
+    "description": "Add a custom biome for painting; returns its id. There can be at most 255 biomes",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "color",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "habitability",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Biomes.remove",
+    "signature": "Biomes.remove(biomeId: number)",
+    "description": "Remove a custom biome that no cell uses; the generated biomes stay",
+    "parameters": [
+      {
+        "name": "biomeId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Biomes.setCells",
+    "signature": "Biomes.setCells(biomeId: number, cellIds: number[])",
+    "description": "Paint land cells with a biome; a cell's rural population does not follow until population is regenerated",
+    "parameters": [
+      {
+        "name": "biomeId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "cellIds",
+        "type": "number[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Biomes.restore",
+    "signature": "Biomes.restore()",
+    "description": "Restore the generated biomes: their default names, colors and habitability, and the cells they cover. Custom biomes are removed",
+    "parameters": []
+  },
+  {
+    "name": "Rivers.rename",
+    "signature": "Rivers.rename(riverId: number, name: string)",
+    "description": "Rename a river; a custom label keeps its pattern when the old name stands in it as a whole word",
+    "parameters": [
+      {
+        "name": "riverId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Rivers.setType",
+    "signature": "Rivers.setType(riverId: number, type: string)",
+    "description": "Set a river's type, a free label such as River, Creek or Fork",
+    "parameters": [
+      {
+        "name": "riverId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Rivers.setGroup",
+    "signature": "Rivers.setGroup(riverId: number, group: string)",
+    "description": "Move a river to another river group, which sets how it is drawn",
+    "parameters": [
+      {
+        "name": "riverId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "group",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Rivers.add",
+    "signature": "Rivers.add(x: number, y: number)",
+    "description": "Start a river at a land point; it flows downhill to the sea, a lake or another river. Returns the river holding it",
+    "parameters": [
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Rivers.remove",
+    "signature": "Rivers.remove(riverId: number)",
+    "description": "Remove a river with all its tributaries; lakes forget them",
+    "parameters": [
+      {
+        "name": "riverId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Rivers.setParent",
+    "signature": "Rivers.setParent(riverId: number, parentId: number)",
+    "description": "Make a river a tributary of another, or a mainstem when the parent is itself; the basin follows",
+    "parameters": [
+      {
+        "name": "riverId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "parentId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Rivers.setWidth",
+    "signature": "Rivers.setWidth(riverId: number, sourceWidth: number, widthFactor: number)",
+    "description": "Set a river's width at its source and how fast it widens downstream; its mouth width follows",
+    "parameters": [
+      {
+        "name": "riverId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "sourceWidth",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "widthFactor",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Rivers.setLocked",
+    "signature": "Rivers.setLocked(riverId: number, locked: boolean)",
+    "description": "Lock a river so regeneration keeps its course and data, or unlock it",
+    "parameters": [
+      {
+        "name": "riverId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "locked",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Rivers.create",
+    "signature": "Rivers.create(cellIds: number[])",
+    "description": "Draw a river through cells from source to mouth, each a neighbor of the one before (`pack.cells.c`); it joins the river at its last cell, if any. Returns its id",
+    "parameters": [
+      {
+        "name": "cellIds",
+        "type": "number[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Routes.rename",
+    "signature": "Routes.rename(routeId: number, name: string)",
+    "description": "Rename a route",
+    "parameters": [
+      {
+        "name": "routeId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Routes.setGroup",
+    "signature": "Routes.setGroup(routeId: number, group: string)",
+    "description": "Move a route to another route group, such as roads, trails or searoutes",
+    "parameters": [
+      {
+        "name": "routeId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "group",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Routes.add",
+    "signature": "Routes.add(fromBurgId: number, toBurgId: number, group: string)",
+    "description": "Build a route between two burgs along the cheapest path: roads and trails by land, searoutes by water. Returns its id",
+    "parameters": [
+      {
+        "name": "fromBurgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "toBurgId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "group",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Routes.remove",
+    "signature": "Routes.remove(...routeIds: number[])",
+    "description": "Remove routes and their cell connections",
+    "parameters": [
+      {
+        "name": "routeIds",
+        "type": "number[]",
+        "required": true,
+        "rest": true
+      }
+    ]
+  },
+  {
+    "name": "Routes.setLocked",
+    "signature": "Routes.setLocked(routeId: number, locked: boolean)",
+    "description": "Lock a route so regeneration keeps it, or unlock it",
+    "parameters": [
+      {
+        "name": "routeId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "locked",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Routes.create",
+    "signature": "Routes.create(points: number[][], group: string)",
+    "description": "Draw a route in a group through map points [x, y], each in the cell under it. Returns its id",
+    "parameters": [
+      {
+        "name": "points",
+        "type": "number[][]",
+        "required": true
+      },
+      {
+        "name": "group",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Routes.split",
+    "signature": "Routes.split(routeId: number, pointIndex: number)",
+    "description": "Split a route at one of its inner points: the route ends there and a new one of the same group goes on. Returns the new id",
+    "parameters": [
+      {
+        "name": "routeId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "pointIndex",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Routes.join",
+    "signature": "Routes.join(routeId: number, otherId: number)",
+    "description": "Join a route of the same group that starts or ends where this one starts or ends; the other route is removed",
+    "parameters": [
+      {
+        "name": "routeId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "otherId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Features.rename",
+    "signature": "Features.rename(featureId: number, name: string)",
+    "description": "Rename a geographical feature: an island, lake or ocean",
+    "parameters": [
+      {
+        "name": "featureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Features.setSubtype",
+    "signature": "Features.setSubtype(featureId: number, subtype: string)",
+    "description": "Set a feature's subtype within its type: a lake's freshwater, salt, dry…, an island's continent, island or isle, an ocean's ocean, sea or gulf. Generators read it on their next run",
+    "parameters": [
+      {
+        "name": "featureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "subtype",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Features.setGroup",
+    "signature": "Features.setGroup(featureId: number, group: string)",
+    "description": "Move a lake to another lake group, which sets how it is drawn",
+    "parameters": [
+      {
+        "name": "featureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "group",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Features.setCoastline",
+    "signature": "Features.setCoastline(featureId: number, settings: Partial<CoastlineSettings> | null)",
+    "description": "Give a feature its own coastline settings, merged over the current ones; null makes it follow the map settings again",
+    "parameters": [
+      {
+        "name": "featureId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "settings",
+        "type": "Partial<CoastlineSettings> | null",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Zones.rename",
+    "signature": "Zones.rename(zoneId: number, name: string)",
+    "description": "Rename a zone; its name is its description",
+    "parameters": [
+      {
+        "name": "zoneId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Zones.recolor",
+    "signature": "Zones.recolor(zoneId: number, color: string)",
+    "description": "Set a zone's color",
+    "parameters": [
+      {
+        "name": "zoneId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "color",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Zones.setType",
+    "signature": "Zones.setType(zoneId: number, type: string)",
+    "description": "Set a zone's type, a free label such as Invasion or Disease",
+    "parameters": [
+      {
+        "name": "zoneId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Zones.setHidden",
+    "signature": "Zones.setHidden(zoneId: number, hidden: boolean)",
+    "description": "Hide or show a zone",
+    "parameters": [
+      {
+        "name": "zoneId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "hidden",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Zones.setCells",
+    "signature": "Zones.setCells(zoneId: number, cells: number[])",
+    "description": "Set the cells a zone covers, as a list of cell ids",
+    "parameters": [
+      {
+        "name": "zoneId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "cells",
+        "type": "number[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Zones.add",
+    "signature": "Zones.add(name: string, type: string, cells: number[])",
+    "description": "Add a zone over a list of cell ids; returns its id",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "cells",
+        "type": "number[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Zones.remove",
+    "signature": "Zones.remove(zoneId: number)",
+    "description": "Remove a zone",
+    "parameters": [
+      {
+        "name": "zoneId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Zones.setPopulation",
+    "signature": "Zones.setPopulation(zoneId: number, rural: number, urban: number)",
+    "description": "Set the rural and urban population of a zone's land, in people: its cells and burgs scale to the totals",
+    "parameters": [
+      {
+        "name": "zoneId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "rural",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "urban",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Markers.rename",
+    "signature": "Markers.rename(markerId: number, name: string)",
+    "description": "Rename a marker",
+    "parameters": [
+      {
+        "name": "markerId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Markers.setIcon",
+    "signature": "Markers.setIcon(markerId: number, icon: string)",
+    "description": "Set a marker's icon: an emoji or an icon id",
+    "parameters": [
+      {
+        "name": "markerId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "icon",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Markers.setType",
+    "signature": "Markers.setType(markerId: number, type: string)",
+    "description": "Set a marker's type, a free label such as volcano or ruins",
+    "parameters": [
+      {
+        "name": "markerId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Markers.setHidden",
+    "signature": "Markers.setHidden(markerId: number, hidden: boolean)",
+    "description": "Hide or show a marker",
+    "parameters": [
+      {
+        "name": "markerId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "hidden",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Markers.place",
+    "signature": "Markers.place(x: number, y: number, type: string, details: MarkerDetails = {})",
+    "description": "Place a marker at a map point with details: its name, legend note (HTML, as Notes.write takes) and icon (an emoji or icon id). A type from the markers config, such as volcanoes or ruins, generates all three, each replaced by the one given; any other type needs a note. Returns its id",
+    "parameters": [
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "details",
+        "type": "MarkerDetails",
+        "required": false,
+        "defaultExpression": "{}"
+      }
+    ]
+  },
+  {
+    "name": "Markers.remove",
+    "signature": "Markers.remove(markerId: number)",
+    "description": "Remove a marker",
+    "parameters": [
+      {
+        "name": "markerId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Markers.move",
+    "signature": "Markers.move(markerId: number, x: number, y: number)",
+    "description": "Move a marker to a map point",
+    "parameters": [
+      {
+        "name": "markerId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Markers.setPinned",
+    "signature": "Markers.setPinned(markerId: number, pinned: boolean)",
+    "description": "Pin a marker so it shows even when its type is filtered out, or unpin it",
+    "parameters": [
+      {
+        "name": "markerId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "pinned",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Markers.setLocked",
+    "signature": "Markers.setLocked(markerId: number, locked: boolean)",
+    "description": "Lock a marker so regeneration keeps it, or unlock it",
+    "parameters": [
+      {
+        "name": "markerId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "locked",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Markers.setAppearance",
+    "signature": "Markers.setAppearance(markerId: number, appearance: MarkerAppearance)",
+    "description": "Set how a marker looks: size (marker), px (icon size), dx and dy (icon shift, %), pin shape, fill and stroke (pin), iconFill and iconStroke. null restores a default",
+    "parameters": [
+      {
+        "name": "markerId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "appearance",
+        "type": "MarkerAppearance",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "AddedLabels.rename",
+    "signature": "AddedLabels.rename(labelId: number, text: string)",
+    "description": "Change the text of a label placed on the map",
+    "parameters": [
+      {
+        "name": "labelId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "text",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "AddedLabels.place",
+    "signature": "AddedLabels.place(x: number, y: number, text: string, group?: string)",
+    "description": "Place a text label at a map point, in an \"added\" label group (default: the first one). Returns its id",
+    "parameters": [
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "text",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "group",
+        "type": "string",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "AddedLabels.remove",
+    "signature": "AddedLabels.remove(labelId: number)",
+    "description": "Remove a label placed on the map",
+    "parameters": [
+      {
+        "name": "labelId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Labels.setGroup",
+    "signature": "Labels.setGroup(type: LabelType, id: number, group: string)",
+    "description": "Move a label to a label group, which sets its style and when it shows",
+    "parameters": [
+      {
+        "name": "type",
+        "type": "LabelType",
+        "required": true
+      },
+      {
+        "name": "id",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "group",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Labels.setLayout",
+    "signature": "Labels.setLayout(type: LabelType, id: number, layout: LabelLayout)",
+    "description": "Adjust a label: dx and dy shift it, fontSize (30–300%) and letterSpacing (0–20 px) size its text, startOffset (0–100%) slides a label along its path, hidden hides it. null restores the automatic value",
+    "parameters": [
+      {
+        "name": "type",
+        "type": "LabelType",
+        "required": true
+      },
+      {
+        "name": "id",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "layout",
+        "type": "LabelLayout",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Labels.reset",
+    "signature": "Labels.reset(type: LabelType, id: number)",
+    "description": "Return a label to its automatic placement and style; an added label keeps its text and group",
+    "parameters": [
+      {
+        "name": "type",
+        "type": "LabelType",
+        "required": true
+      },
+      {
+        "name": "id",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Military.rename",
+    "signature": "Military.rename(stateId: number, regimentId: number, name: string)",
+    "description": "Rename a regiment, addressed by its state and its own id",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "regimentId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Military.remove",
+    "signature": "Military.remove(stateId: number, regimentId: number)",
+    "description": "Disband a regiment, addressed by its state and its own id",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "regimentId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Military.add",
+    "signature": "Military.add(stateId: number, x: number, y: number)",
+    "description": "Raise an empty regiment of a state at a map point, a fleet on water; returns its id",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Military.setAlert",
+    "signature": "Military.setAlert(stateId: number, alert: number)",
+    "description": "Set a state's war alert, the modifier of its forces (generated from 0.1 to 5): every regiment's troops scale with it",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "alert",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Military.setUnits",
+    "signature": "Military.setUnits(stateId: number, regimentId: number, units: Record<string, number>)",
+    "description": "Set a regiment's troops by unit name, such as { infantry: 800, archers: 200 }; the total follows",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "regimentId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "units",
+        "type": "Record<string, number>",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Military.setNaval",
+    "signature": "Military.setNaval(stateId: number, regimentId: number, naval: boolean)",
+    "description": "Make a regiment a fleet or a land regiment",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "regimentId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "naval",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Military.setIcon",
+    "signature": "Military.setIcon(stateId: number, regimentId: number, icon: string)",
+    "description": "Set a regiment's icon: an emoji or an icon id",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "regimentId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "icon",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Military.move",
+    "signature": "Military.move(stateId: number, regimentId: number, x: number, y: number)",
+    "description": "Move a regiment to a map point; its base stays",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "regimentId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Military.rotate",
+    "signature": "Military.rotate(stateId: number, regimentId: number, angle: number)",
+    "description": "Turn a regiment to an angle in degrees, from -180 to 180",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "regimentId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "angle",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Military.setBase",
+    "signature": "Military.setBase(stateId: number, regimentId: number, x: number, y: number)",
+    "description": "Move a regiment's base, where it is stationed, to a map point",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "regimentId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Military.split",
+    "signature": "Military.split(stateId: number, regimentId: number, shift = REGIMENT_SIZE * 2)",
+    "description": "Split a regiment in two halves; the new one stands just below. Returns its id",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "regimentId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "shift",
+        "type": "number",
+        "required": false,
+        "defaultExpression": "REGIMENT_SIZE * 2"
+      }
+    ]
+  },
+  {
+    "name": "Military.attach",
+    "signature": "Military.attach(stateId: number, regimentId: number, targetStateId: number, targetId: number)",
+    "description": "Attach a regiment to another, of any state: its troops and note join the target and it is disbanded",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "regimentId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "targetStateId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "targetId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Emblems.set",
+    "signature": "Emblems.set(key: string, coa: Emblem)",
+    "description": "Set the emblem of a state, province or burg, keyed like \"state:3\": a heraldic emblem in the generator's vocabulary, or { icon } for a picture. Its size and position stay",
+    "parameters": [
+      {
+        "name": "key",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "coa",
+        "type": "Emblem",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Emblems.regenerateOne",
+    "signature": "Emblems.regenerateOne(key: string)",
+    "description": "Draw a new emblem for a state, province or burg, akin to its overlord's; its shield, size and position stay",
+    "parameters": [
+      {
+        "name": "key",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Emblems.place",
+    "signature": "Emblems.place(key: string, x: number | null, y: number | null, size: number | null)",
+    "description": "Place an emblem on the map: x and y in map units, size from 0 to 5. null returns a value to automatic",
+    "parameters": [
+      {
+        "name": "key",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "x",
+        "type": "number | null",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number | null",
+        "required": true
+      },
+      {
+        "name": "size",
+        "type": "number | null",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Events.add",
+    "signature": "Events.add(event: NewEvent)",
+    "description": "Add an event, placed by its start after others of its date; returns its id",
+    "parameters": [
+      {
+        "name": "event",
+        "type": "NewEvent",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Events.update",
+    "signature": "Events.update(id: number, patch: EventPatch)",
+    "description": "Change an event; it becomes the user's",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "patch",
+        "type": "EventPatch",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Events.remove",
+    "signature": "Events.remove(id: number)",
+    "description": "Remove an event with its parts. Returns the ids removed",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Journeys.add",
+    "signature": "Journeys.add(random = false)",
+    "description": "Add a journey, empty or a random story between burgs; returns its id",
+    "parameters": [
+      {
+        "name": "random",
+        "type": "boolean",
+        "required": false,
+        "defaultExpression": "false"
+      }
+    ]
+  },
+  {
+    "name": "Journeys.remove",
+    "signature": "Journeys.remove(journeyId: number)",
+    "description": "Remove a journey",
+    "parameters": [
+      {
+        "name": "journeyId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Journeys.rename",
+    "signature": "Journeys.rename(journeyId: number, name: string)",
+    "description": "Rename a journey",
+    "parameters": [
+      {
+        "name": "journeyId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Journeys.setType",
+    "signature": "Journeys.setType(journeyId: number, type: string)",
+    "description": "Set a journey's type, a free label such as Quest, Raid or Pilgrimage",
+    "parameters": [
+      {
+        "name": "journeyId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Journeys.recolor",
+    "signature": "Journeys.recolor(journeyId: number, color: string)",
+    "description": "Set a journey's color; segments without their own color take it",
+    "parameters": [
+      {
+        "name": "journeyId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "color",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Journeys.setHidden",
+    "signature": "Journeys.setHidden(journeyId: number, hidden: boolean)",
+    "description": "Hide or show a journey on the map",
+    "parameters": [
+      {
+        "name": "journeyId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "hidden",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Journeys.setLocked",
+    "signature": "Journeys.setLocked(journeyId: number, locked: boolean)",
+    "description": "Lock a journey so regeneration keeps it, or unlock it",
+    "parameters": [
+      {
+        "name": "journeyId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "locked",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Journeys.addSegment",
+    "signature": "Journeys.addSegment(journeyId: number)",
+    "description": "Append an empty segment to a journey, starting where the previous one ended; returns its id",
+    "parameters": [
+      {
+        "name": "journeyId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Journeys.removeSegment",
+    "signature": "Journeys.removeSegment(journeyId: number, segmentId: number)",
+    "description": "Remove a segment of a journey",
+    "parameters": [
+      {
+        "name": "journeyId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "segmentId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Journeys.moveSegment",
+    "signature": "Journeys.moveSegment(journeyId: number, segmentId: number, index: number)",
+    "description": "Move a segment to a position in its journey, counted from 0",
+    "parameters": [
+      {
+        "name": "journeyId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "segmentId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "index",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Journeys.setSegment",
+    "signature": "Journeys.setSegment(journeyId: number, segmentId: number, fields: SegmentFields)",
+    "description": "Change a segment: name, color (null = the journey's), hidden, transport, speed (km/h), duration (hours, null = from distance and speed), from and to (cells), avoidRoads. A changed transport, endpoint or road choice reroutes it",
+    "parameters": [
+      {
+        "name": "journeyId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "segmentId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "fields",
+        "type": "SegmentFields",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Journeys.resetSegment",
+    "signature": "Journeys.resetSegment(journeyId: number, segmentId: number)",
+    "description": "Drop a segment's manual overrides, color, speed, duration and drawn path, and route it again",
+    "parameters": [
+      {
+        "name": "journeyId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "segmentId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Goods.rename",
+    "signature": "Goods.rename(goodId: number, name: string)",
+    "description": "Rename a good",
+    "parameters": [
+      {
+        "name": "goodId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Goods.setIcon",
+    "signature": "Goods.setIcon(goodId: number, icon: string)",
+    "description": "Set a good's icon: an emoji or an icon id",
+    "parameters": [
+      {
+        "name": "goodId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "icon",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Goods.recolor",
+    "signature": "Goods.recolor(goodId: number, color: string)",
+    "description": "Set a good's color on the Goods layer",
+    "parameters": [
+      {
+        "name": "goodId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "color",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Goods.setPrice",
+    "signature": "Goods.setPrice(goodId: number, value: number)",
+    "description": "Set a good's base value per unit, in the map's currency; markets price it from this on the next economy run",
+    "parameters": [
+      {
+        "name": "goodId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "value",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Goods.setCarriage",
+    "signature": "Goods.setCarriage(goodId: number, carriage: number)",
+    "description": "Set the price of carrying one unit over a decima, a tenth of the map's diagonal, in the map's currency; takes effect on the next economy run",
+    "parameters": [
+      {
+        "name": "goodId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "carriage",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Goods.setDevelopment",
+    "signature": "Goods.setDevelopment(goodId: number, development: number)",
+    "description": "Set the least development, 0–100, a cell needs to produce a good; 0 for none. Takes effect on the next economy run",
+    "parameters": [
+      {
+        "name": "goodId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "development",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Goods.setUnit",
+    "signature": "Goods.setUnit(goodId: number, unit: string)",
+    "description": "Set the unit a good is counted in, such as \"barrel\"; empty for none",
+    "parameters": [
+      {
+        "name": "goodId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "unit",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Goods.setTags",
+    "signature": "Goods.setTags(goodId: number, tags: string[])",
+    "description": "Set a good's tags, such as \"food, luxury\"",
+    "parameters": [
+      {
+        "name": "goodId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "tags",
+        "type": "string[]",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Goods.setProduction",
+    "signature": "Goods.setProduction(goodId: number, rules: ProductionRules)",
+    "description": "Set how a good is produced: deposits ([min, max] on the map), depositYield (multiplier on each deposit's output), clustering (chance, 0–1, a deposit lands beside the previous one), recipes ([{ goodId: amount }]), biomeOutput ({ biomeId: amount }), multipliers ({ cultureType | culture | state | religion | biome | zone: { key: factor } }), demandCoverage ({ category: share }). A key set to null clears it. Takes effect on the next economy run",
+    "parameters": [
+      {
+        "name": "goodId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "rules",
+        "type": "ProductionRules",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Markets.rename",
+    "signature": "Markets.rename(marketId: number, name: string)",
+    "description": "Rename a market; empty takes its center burg's name again",
+    "parameters": [
+      {
+        "name": "marketId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Markets.recolor",
+    "signature": "Markets.recolor(marketId: number, color: string)",
+    "description": "Set a market's color on the Markets layer",
+    "parameters": [
+      {
+        "name": "marketId",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "color",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Lore.rename",
+    "signature": "Lore.rename(name: string)",
+    "description": "Rename the map; files it is downloaded as take the name",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Lore.setYear",
+    "signature": "Lore.setYear(year: number)",
+    "description": "Set the current year, a whole number that may be negative; history and battle reports are dated by it",
+    "parameters": [
+      {
+        "name": "year",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Lore.setEra",
+    "signature": "Lore.setEra(era: string, eraShort?: string)",
+    "description": "Set the era the current year belongs to and its short form, such as \"Winter Era\" and \"WE\"; without one the short form is abbreviated from the era",
+    "parameters": [
+      {
+        "name": "era",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "eraShort",
+        "type": "string",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "Lore.setDescription",
+    "signature": "Lore.setDescription(text: string)",
+    "description": "Set the author's free-text description of the world; empty clears it",
+    "parameters": [
+      {
+        "name": "text",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Notes.write",
+    "signature": "Notes.write(key: string, html: string)",
+    "description": "Replace an entity's note with HTML from the notes editor's subset; empty html removes the note",
+    "parameters": [
+      {
+        "name": "key",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "html",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Toponyms.setMeaning",
+    "signature": "Toponyms.setMeaning(key: string, text: string)",
+    "description": "Say what a name means in notation, such as \"owner-generic: ~Eadric, town\", or a proper name with its meaning in own words: \"proper: ~Drakmor = Where the dragon fell\"; the name itself stays. Empty text clears it. The key is a burg's, state's, province's, river's or feature's. A rename makes it a proper name, so set it after",
+    "parameters": [
+      {
+        "name": "key",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "text",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "Styles.setValue",
+    "signature": "Styles.setValue(path: string, value: unknown)",
+    "description": "Set one value of `styles` by its path, such as \"ocean.groups.base.attrs.fill\"; null unsets an attr. Draws nothing",
+    "parameters": [
+      {
+        "name": "path",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "value",
+        "type": "unknown",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "StylePresets.apply",
+    "signature": "StylePresets.apply(name: string)",
+    "description": "Replace the whole style with a preset's, such as \"ancient\", keeping the relief density; Styles.setValue after it adjusts the result",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  }
+]

@@ -1,0 +1,2453 @@
+[
+  {
+    "name": "web.assistant",
+    "description": "Azgaar Assistant",
+    "aliases": "help chat question ask faq support how why what ?"
+  },
+  {
+    "name": "web.startTour",
+    "description": "Start Interactive Tour",
+    "aliases": "help guide tutorial"
+  },
+  {
+    "name": "web.newMap",
+    "description": "Generate New Map",
+    "aliases": "regenerate random create"
+  },
+  {
+    "name": "web.saveToMachine",
+    "description": "Save Map File",
+    "aliases": "save .map disk"
+  },
+  {
+    "name": "web.overwriteMapFile",
+    "description": "Overwrite Saved Map File",
+    "aliases": "save same file update replace .map"
+  },
+  {
+    "name": "web.loadFromFile",
+    "description": "Load Map from File",
+    "aliases": "open upload disk"
+  },
+  {
+    "name": "web.quickLoad",
+    "description": "Quick Load Map",
+    "aliases": "browser storage restore"
+  },
+  {
+    "name": "web.saveToStorage",
+    "description": "Save Map to browser storage",
+    "aliases": "browser storage"
+  },
+  {
+    "name": "web.saveToDropbox",
+    "description": "Save Map to Dropbox",
+    "aliases": "cloud"
+  },
+  {
+    "name": "web.loadFromURL",
+    "description": "Load Map from URL",
+    "aliases": "open link"
+  },
+  {
+    "name": "web.saveButton",
+    "description": "Show Save Panel",
+    "aliases": "store dialog"
+  },
+  {
+    "name": "web.loadButton",
+    "description": "Load Map",
+    "aliases": "open dialog"
+  },
+  {
+    "name": "web.exportButton",
+    "description": "Show Export Panel",
+    "aliases": "map download image data"
+  },
+  {
+    "name": "web.copyMapURL",
+    "description": "Copy Map URL",
+    "aliases": "seed link share clipboard"
+  },
+  {
+    "name": "web.seedHistory",
+    "description": "Show Seed History",
+    "aliases": "previous maps restore"
+  },
+  {
+    "name": "web.editStatesButton",
+    "description": "States Editor",
+    "aliases": "countries kingdoms nations"
+  },
+  {
+    "name": "web.overviewBurgsButton",
+    "description": "Burgs Overview",
+    "aliases": "settlements cities towns villages"
+  },
+  {
+    "name": "web.editCulturesButton",
+    "description": "Cultures Editor",
+    "aliases": "people"
+  },
+  {
+    "name": "web.editReligions",
+    "description": "Religions Editor",
+    "aliases": "faith beliefs"
+  },
+  {
+    "name": "web.editProvincesButton",
+    "description": "Provinces Editor",
+    "aliases": "territories counties"
+  },
+  {
+    "name": "web.editHeightmapButton",
+    "description": "Edit Heightmap",
+    "aliases": "terrain elevation"
+  },
+  {
+    "name": "web.editBiomesButton",
+    "description": "Biomes Editor",
+    "aliases": "environment terrain"
+  },
+  {
+    "name": "web.editReliefRules",
+    "description": "Relief Rules",
+    "aliases": "terrain icons mountains hills trees biome rules"
+  },
+  {
+    "name": "web.editDiplomacyButton",
+    "description": "Diplomacy Overview",
+    "aliases": "relations allies wars"
+  },
+  {
+    "name": "web.overviewFeaturesButton",
+    "description": "Geographical Features Overview",
+    "aliases": "islands lakes oceans landmasses water bodies continents"
+  },
+  {
+    "name": "web.overviewRiversButton",
+    "description": "Rivers Overview",
+    "aliases": "waterways"
+  },
+  {
+    "name": "web.overviewRoutesButton",
+    "description": "Routes Overview",
+    "aliases": "roads paths trails"
+  },
+  {
+    "name": "web.overviewMarkersButton",
+    "description": "Markers Overview",
+    "aliases": "points of interest"
+  },
+  {
+    "name": "web.overviewLabelsButton",
+    "description": "Labels Overview",
+    "aliases": "text typography"
+  },
+  {
+    "name": "web.editZonesButton",
+    "description": "Zones Editor",
+    "aliases": "areas regions"
+  },
+  {
+    "name": "web.overviewMilitaryButton",
+    "description": "Military Overview",
+    "aliases": "armies regiments"
+  },
+  {
+    "name": "web.regiments",
+    "description": "Regiments Overview",
+    "aliases": "military armies"
+  },
+  {
+    "name": "web.editEmblemButton",
+    "description": "Edit Emblem",
+    "aliases": "heraldry coat of arms"
+  },
+  {
+    "name": "web.openChronicleButton",
+    "description": "Chronicle",
+    "aliases": "history events wars battles alliances relations timeline"
+  },
+  {
+    "name": "web.editNotesButton",
+    "description": "Notes Editor",
+    "aliases": "lore descriptions legends"
+  },
+  {
+    "name": "web.lore",
+    "description": "Setup Lore",
+    "aliases": "description history story"
+  },
+  {
+    "name": "web.editNamesBaseButton",
+    "description": "Namesbases Overview",
+    "aliases": "names language"
+  },
+  {
+    "name": "web.editUnitsButton",
+    "description": "Units Editor",
+    "aliases": "scale distance population"
+  },
+  {
+    "name": "web.editCoastlineSettings",
+    "description": "Coastline Settings",
+    "aliases": "coast islands oceans"
+  },
+  {
+    "name": "web.editMeasurersButton",
+    "description": "Measurers Editor",
+    "aliases": "rulers distances"
+  },
+  {
+    "name": "web.editGoods",
+    "description": "Goods Editor",
+    "aliases": "resources products economy"
+  },
+  {
+    "name": "web.editDevelopmentButton",
+    "description": "Development Editor",
+    "aliases": "technology tech level era civilization progress"
+  },
+  {
+    "name": "web.eras",
+    "description": "Eras",
+    "aliases": "development technology rename"
+  },
+  {
+    "name": "web.overviewMarketsButton",
+    "description": "Markets Overview",
+    "aliases": "economy trade"
+  },
+  {
+    "name": "web.productionChains",
+    "description": "Production Chains",
+    "aliases": "goods recipes economy"
+  },
+  {
+    "name": "web.editTradeAnimationButton",
+    "description": "Trade Animation Editor",
+    "aliases": "economy"
+  },
+  {
+    "name": "web.overviewJourneysButton",
+    "description": "Journeys Overview",
+    "aliases": "travel quests"
+  },
+  {
+    "name": "web.transports",
+    "description": "Transport Types",
+    "aliases": "journeys travel speed"
+  },
+  {
+    "name": "web.burgGroups",
+    "description": "Configure burg groups",
+    "aliases": "settlements cities towns villages types"
+  },
+  {
+    "name": "web.labelGroups",
+    "description": "Configure Label Groups",
+    "aliases": "labels text typography fonts"
+  },
+  {
+    "name": "web.routeGroups",
+    "description": "Edit route groups",
+    "aliases": "roads paths trails types"
+  },
+  {
+    "name": "web.riverGroups",
+    "description": "Edit river groups",
+    "aliases": "rivers streams frozen dry lava types"
+  },
+  {
+    "name": "web.world",
+    "description": "World Configurator",
+    "aliases": "climate size latitude temperature"
+  },
+  {
+    "name": "web.overviewCellsButton",
+    "description": "Cell Details",
+    "aliases": "cell information"
+  },
+  {
+    "name": "web.overviewChartsButton",
+    "description": "Data Charts",
+    "aliases": "statistics graphs"
+  },
+  {
+    "name": "web.addBurgTool",
+    "description": "Add Burg",
+    "aliases": "add burgs settlement city town village"
+  },
+  {
+    "name": "web.addLabel",
+    "description": "Add Label",
+    "aliases": "text"
+  },
+  {
+    "name": "web.addMarker",
+    "description": "Add Marker",
+    "aliases": "point of interest"
+  },
+  {
+    "name": "web.addRiver",
+    "description": "Add River",
+    "aliases": "waterway"
+  },
+  {
+    "name": "web.drawRiver",
+    "description": "Draw River",
+    "aliases": "add waterway manually"
+  },
+  {
+    "name": "web.addRoute",
+    "description": "Add Route",
+    "aliases": "road trail path"
+  },
+  {
+    "name": "web.selectHeightmap",
+    "description": "Select Heightmap Template",
+    "aliases": "precreated generation options"
+  },
+  {
+    "name": "web.openSubmapTool",
+    "description": "Create Submap",
+    "aliases": "generate region"
+  },
+  {
+    "name": "web.openTransformTool",
+    "description": "Transform Map",
+    "aliases": "rotate resize"
+  },
+  {
+    "name": "web.openWrapTool",
+    "description": "Wrap Tool",
+    "aliases": "reshape cells brush"
+  },
+  {
+    "name": "web.openMinimapButton",
+    "description": "Minimap",
+    "aliases": "navigation"
+  },
+  {
+    "name": "web.viewMesh",
+    "description": "3D Preview",
+    "aliases": "view mode mesh"
+  },
+  {
+    "name": "web.viewGlobe",
+    "description": "Open Globe View",
+    "aliases": "view mode planet"
+  },
+  {
+    "name": "web.showStatesChart",
+    "description": "States bubble chart",
+    "aliases": "countries kingdoms area population bubble"
+  },
+  {
+    "name": "web.showProvincesChart",
+    "description": "Provinces chart",
+    "aliases": "territories area population treemap"
+  },
+  {
+    "name": "web.showBurgsChart",
+    "description": "Burgs bubble chart",
+    "aliases": "settlements cities population bubble"
+  },
+  {
+    "name": "web.showCulturesHierarchy",
+    "description": "Cultures tree",
+    "aliases": "people origins tree"
+  },
+  {
+    "name": "web.showReligionsHierarchy",
+    "description": "Religions tree",
+    "aliases": "faith beliefs origins tree"
+  },
+  {
+    "name": "web.regenerateStates",
+    "description": "Regenerate: States",
+    "aliases": "generate countries kingdoms"
+  },
+  {
+    "name": "web.regenerateProvinces",
+    "description": "Regenerate: Provinces",
+    "aliases": "generate counties"
+  },
+  {
+    "name": "web.regenerateBurgs",
+    "description": "Regenerate: Burgs",
+    "aliases": "generate settlements cities towns"
+  },
+  {
+    "name": "web.regenerateCultures",
+    "description": "Regenerate: Cultures",
+    "aliases": "generate people"
+  },
+  {
+    "name": "web.regenerateReligions",
+    "description": "Regenerate: Religions",
+    "aliases": "generate faith"
+  },
+  {
+    "name": "web.regenerateRivers",
+    "description": "Regenerate: Rivers",
+    "aliases": "generate waterways"
+  },
+  {
+    "name": "web.regenerateRoutes",
+    "description": "Regenerate: Routes",
+    "aliases": "generate roads"
+  },
+  {
+    "name": "web.regenerateStateLabels",
+    "description": "Regenerate: State Labels",
+    "aliases": "generate text placement"
+  },
+  {
+    "name": "web.regenerateReliefIcons",
+    "description": "Regenerate: Relief",
+    "aliases": "generate mountains forests"
+  },
+  {
+    "name": "web.regenerateEmblems",
+    "description": "Regenerate: Emblems",
+    "aliases": "generate heraldry"
+  },
+  {
+    "name": "web.regenerateMarkers",
+    "description": "Regenerate: Markers",
+    "aliases": "generate points of interest settings configure multiplier"
+  },
+  {
+    "name": "web.regenerateZones",
+    "description": "Regenerate: Zones",
+    "aliases": "generate regions"
+  },
+  {
+    "name": "web.regenerateMilitary",
+    "description": "Regenerate: Military",
+    "aliases": "generate armies regiments"
+  },
+  {
+    "name": "web.regeneratePopulation",
+    "description": "Regenerate: Population",
+    "aliases": "generate people"
+  },
+  {
+    "name": "web.regenerateEconomy",
+    "description": "Regenerate: Economy",
+    "aliases": "generate goods resources deposits markets production trade"
+  },
+  {
+    "name": "web.regenerateIce",
+    "description": "Regenerate: Ice",
+    "aliases": "generate glaciers icebergs"
+  },
+  {
+    "name": "web.zoomReset",
+    "description": "Reset Zoom",
+    "aliases": "fit view whole map"
+  },
+  {
+    "name": "web.zoomIn",
+    "description": "Zoom In",
+    "aliases": "view closer"
+  },
+  {
+    "name": "web.zoomOut",
+    "description": "Zoom Out",
+    "aliases": "view farther"
+  },
+  {
+    "name": "web.toggleOptions",
+    "description": "Toggle Menu",
+    "aliases": "options panel show hide"
+  },
+  {
+    "name": "web.layersTab",
+    "description": "Layers Tab",
+    "aliases": "menu panel"
+  },
+  {
+    "name": "web.styleTab",
+    "description": "Style Tab",
+    "aliases": "menu panel editor"
+  },
+  {
+    "name": "web.optionsTab",
+    "description": "Options Tab",
+    "aliases": "menu panel settings"
+  },
+  {
+    "name": "web.toolsTab",
+    "description": "Tools Tab",
+    "aliases": "menu panel"
+  },
+  {
+    "name": "web.aboutTab",
+    "description": "About Tab",
+    "aliases": "menu panel info credits"
+  },
+  {
+    "name": "web.exportSvg",
+    "description": "Export as SVG",
+    "aliases": "download vector image"
+  },
+  {
+    "name": "web.exportPng",
+    "description": "Export as PNG",
+    "aliases": "download image"
+  },
+  {
+    "name": "web.exportJpeg",
+    "description": "Export as JPEG",
+    "aliases": "download image"
+  },
+  {
+    "name": "web.exportTiles",
+    "description": "Export as PNG Tiles",
+    "aliases": "download zip"
+  },
+  {
+    "name": "web.exportJsonFull",
+    "description": "Export to JSON: Full",
+    "aliases": "download data"
+  },
+  {
+    "name": "web.exportJsonMinimal",
+    "description": "Export to JSON: Minimal",
+    "aliases": "download data"
+  },
+  {
+    "name": "web.exportJsonPackCells",
+    "description": "Export to JSON: Pack cells",
+    "aliases": "download data"
+  },
+  {
+    "name": "web.exportJsonGridCells",
+    "description": "Export to JSON: Grid cells",
+    "aliases": "download data"
+  },
+  {
+    "name": "web.exportGeoJsonCells",
+    "description": "Export to GeoJSON: Cells",
+    "aliases": "download gis"
+  },
+  {
+    "name": "web.exportGeoJsonRoutes",
+    "description": "Export to GeoJSON: Routes",
+    "aliases": "download gis"
+  },
+  {
+    "name": "web.exportGeoJsonRivers",
+    "description": "Export to GeoJSON: Rivers",
+    "aliases": "download gis"
+  },
+  {
+    "name": "web.exportGeoJsonMarkers",
+    "description": "Export to GeoJSON: Markers",
+    "aliases": "download gis"
+  },
+  {
+    "name": "web.exportGeoJsonZones",
+    "description": "Export to GeoJSON: Zones",
+    "aliases": "download gis"
+  },
+  {
+    "name": "web.exportCsvBurgs",
+    "description": "Export to CSV: Burgs",
+    "aliases": "download table settlements cities towns"
+  },
+  {
+    "name": "web.exportCsvBiomes",
+    "description": "Export to CSV: Biomes",
+    "aliases": "download table environment terrain"
+  },
+  {
+    "name": "web.exportCsvChronicle",
+    "description": "Export to CSV: Chronicle",
+    "aliases": "download table history events wars battles"
+  },
+  {
+    "name": "web.exportCsvRelations",
+    "description": "Export to CSV: Relations",
+    "aliases": "download table diplomacy matrix"
+  },
+  {
+    "name": "web.exportCsvGoods",
+    "description": "Export to CSV: Goods",
+    "aliases": "download table resources economy"
+  },
+  {
+    "name": "web.exportCsvMarkers",
+    "description": "Export to CSV: Markers",
+    "aliases": "download table points of interest"
+  },
+  {
+    "name": "web.exportCsvMarkets",
+    "description": "Export to CSV: Markets",
+    "aliases": "download table economy trade"
+  },
+  {
+    "name": "web.exportCsvMilitary",
+    "description": "Export to CSV: Military",
+    "aliases": "download table armies forces"
+  },
+  {
+    "name": "web.exportCsvRegiments",
+    "description": "Export to CSV: Regiments",
+    "aliases": "download table military armies"
+  },
+  {
+    "name": "web.exportCsvNotes",
+    "description": "Export to CSV: Notes",
+    "aliases": "download table lore legends descriptions"
+  },
+  {
+    "name": "web.exportCsvZones",
+    "description": "Export to CSV: Zones",
+    "aliases": "download table areas regions"
+  },
+  {
+    "name": "web.showInfo",
+    "description": "Show App Info",
+    "aliases": "about version help"
+  },
+  {
+    "name": "web.getApp",
+    "description": "Get Desktop App",
+    "aliases": "install download electron"
+  },
+  {
+    "name": "web.toggleSaveReminder",
+    "description": "Toggle Save Reminder",
+    "aliases": "autosave notification"
+  },
+  {
+    "name": "web.optionsReset",
+    "description": "Reset Options",
+    "aliases": "restore defaults clear cache reload"
+  },
+  {
+    "name": "web.savePresetButton",
+    "description": "Save Layers Preset",
+    "aliases": "displayed layers"
+  },
+  {
+    "name": "web.layer:texture",
+    "description": "Toggle Texture"
+  },
+  {
+    "name": "web.layer:heightmap",
+    "description": "Toggle Heightmap"
+  },
+  {
+    "name": "web.layer:lakes",
+    "description": "Toggle Lakes"
+  },
+  {
+    "name": "web.layer:biomes",
+    "description": "Toggle Biomes"
+  },
+  {
+    "name": "web.layer:cells",
+    "description": "Toggle Cells"
+  },
+  {
+    "name": "web.layer:grid",
+    "description": "Toggle Grid"
+  },
+  {
+    "name": "web.layer:coordinates",
+    "description": "Toggle Coordinates"
+  },
+  {
+    "name": "web.layer:compass",
+    "description": "Toggle Wind Rose"
+  },
+  {
+    "name": "web.layer:rivers",
+    "description": "Toggle Rivers"
+  },
+  {
+    "name": "web.layer:relief",
+    "description": "Toggle Relief"
+  },
+  {
+    "name": "web.layer:religions",
+    "description": "Toggle Religions"
+  },
+  {
+    "name": "web.layer:cultures",
+    "description": "Toggle Cultures"
+  },
+  {
+    "name": "web.layer:states",
+    "description": "Toggle States"
+  },
+  {
+    "name": "web.layer:provinces",
+    "description": "Toggle Provinces"
+  },
+  {
+    "name": "web.layer:zones",
+    "description": "Toggle Zones"
+  },
+  {
+    "name": "web.layer:borders",
+    "description": "Toggle Borders"
+  },
+  {
+    "name": "web.layer:routes",
+    "description": "Toggle Routes"
+  },
+  {
+    "name": "web.layer:temperature",
+    "description": "Toggle Temperature"
+  },
+  {
+    "name": "web.layer:ice",
+    "description": "Toggle Ice"
+  },
+  {
+    "name": "web.layer:goods",
+    "description": "Toggle Goods"
+  },
+  {
+    "name": "web.layer:markets",
+    "description": "Toggle Markets"
+  },
+  {
+    "name": "web.layer:trade",
+    "description": "Toggle Trade"
+  },
+  {
+    "name": "web.layer:precipitation",
+    "description": "Toggle Precipitation"
+  },
+  {
+    "name": "web.layer:population",
+    "description": "Toggle Population"
+  },
+  {
+    "name": "web.layer:emblems",
+    "description": "Toggle Emblems"
+  },
+  {
+    "name": "web.layer:burgIcons",
+    "description": "Toggle Icons"
+  },
+  {
+    "name": "web.layer:labels",
+    "description": "Toggle Labels"
+  },
+  {
+    "name": "web.layer:military",
+    "description": "Toggle Military"
+  },
+  {
+    "name": "web.layer:markers",
+    "description": "Toggle Markers"
+  },
+  {
+    "name": "web.layer:journeys",
+    "description": "Toggle Journeys"
+  },
+  {
+    "name": "web.layer:rulers",
+    "description": "Toggle Rulers"
+  },
+  {
+    "name": "web.layer:scaleBar",
+    "description": "Toggle Scale Bar"
+  },
+  {
+    "name": "web.layer:vignette",
+    "description": "Toggle Vignette"
+  },
+  {
+    "name": "web.preset:political",
+    "description": "Apply layer preset political"
+  },
+  {
+    "name": "web.preset:cultural",
+    "description": "Apply layer preset cultural"
+  },
+  {
+    "name": "web.preset:religions",
+    "description": "Apply layer preset religions"
+  },
+  {
+    "name": "web.preset:provinces",
+    "description": "Apply layer preset provinces"
+  },
+  {
+    "name": "web.preset:biomes",
+    "description": "Apply layer preset biomes"
+  },
+  {
+    "name": "web.preset:heightmap",
+    "description": "Apply layer preset heightmap"
+  },
+  {
+    "name": "web.preset:physical",
+    "description": "Apply layer preset physical"
+  },
+  {
+    "name": "web.preset:poi",
+    "description": "Apply layer preset poi"
+  },
+  {
+    "name": "web.preset:goods",
+    "description": "Apply layer preset goods"
+  },
+  {
+    "name": "web.preset:trade",
+    "description": "Apply layer preset trade"
+  },
+  {
+    "name": "web.preset:military",
+    "description": "Apply layer preset military"
+  },
+  {
+    "name": "web.preset:emblems",
+    "description": "Apply layer preset emblems"
+  },
+  {
+    "name": "web.preset:landmass",
+    "description": "Apply layer preset landmass"
+  },
+  {
+    "name": "editor.AiGenerator.open",
+    "description": "AiGenerator open",
+    "parameters": [
+      {
+        "name": "defaultPrompt",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "onApply",
+        "type": "(result: string) => void",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.BattleScreen.open",
+    "description": "BattleScreen open",
+    "parameters": [
+      {
+        "name": "attacker",
+        "type": "Regiment",
+        "required": true
+      },
+      {
+        "name": "defender",
+        "type": "Regiment",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.BattleScreen.watch",
+    "description": "Watch a past battle again from its replay: no orders and no apply, nothing on the map moves",
+    "parameters": [
+      {
+        "name": "eventId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.BattleScreen.showRecord",
+    "description": "The summary of a past battle, played out undrawn from its replay",
+    "parameters": [
+      {
+        "name": "eventId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.BiomesEditor.open",
+    "description": "BiomesEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.BiomesEditor.exportCsv",
+    "description": "BiomesEditor exportCsv",
+    "parameters": []
+  },
+  {
+    "name": "editor.BurgCreator.toggle",
+    "description": "BurgCreator toggle",
+    "parameters": []
+  },
+  {
+    "name": "editor.BurgCreator.stop",
+    "description": "BurgCreator stop",
+    "parameters": []
+  },
+  {
+    "name": "editor.BurgEditor.open",
+    "description": "BurgEditor open",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "string | number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.BurgEditor.refreshName",
+    "description": "BurgEditor refreshName",
+    "parameters": []
+  },
+  {
+    "name": "editor.BurgGroupEditor.open",
+    "description": "BurgGroupEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.BurgsOverview.open",
+    "description": "BurgsOverview open",
+    "parameters": [
+      {
+        "name": "filters",
+        "type": "Filters",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.BurgsOverview.showChart",
+    "description": "BurgsOverview showChart",
+    "parameters": []
+  },
+  {
+    "name": "editor.BurgsOverview.exportCsv",
+    "description": "BurgsOverview exportCsv",
+    "parameters": []
+  },
+  {
+    "name": "editor.CellInfo.open",
+    "description": "CellInfo open",
+    "parameters": []
+  },
+  {
+    "name": "editor.Chronicle.open",
+    "description": "Chronicle open",
+    "parameters": [
+      {
+        "name": "eventId",
+        "type": "number | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.Chronicle.refresh",
+    "description": "Chronicle refresh",
+    "parameters": [
+      {
+        "name": "eventId",
+        "type": "number | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.Chronicle.remove",
+    "description": "Chronicle remove",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.Chronicle.pickPlace",
+    "description": "Chronicle pickPlace",
+    "parameters": [
+      {
+        "name": "buttonId",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "onPick",
+        "type": "(place: Place) => void",
+        "required": true
+      },
+      {
+        "name": "onStop",
+        "type": "(() => void) | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.Chronicle.stopPicking",
+    "description": "Chronicle stopPicking",
+    "parameters": []
+  },
+  {
+    "name": "editor.Chronicle.stateOptions",
+    "description": "Chronicle stateOptions",
+    "parameters": [
+      {
+        "name": "exclude",
+        "type": "number[]",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.Chronicle.typeOptions",
+    "description": "Chronicle typeOptions",
+    "parameters": []
+  },
+  {
+    "name": "editor.Chronicle.exportCsv",
+    "description": "Chronicle exportCsv",
+    "parameters": []
+  },
+  {
+    "name": "editor.ChronicleRecordEditor.open",
+    "description": "ChronicleRecordEditor open",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "rename",
+        "type": "boolean",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.ChronicleRecordEditor.refresh",
+    "description": "ChronicleRecordEditor refresh",
+    "parameters": []
+  },
+  {
+    "name": "editor.ChartsOverview.open",
+    "description": "ChartsOverview open",
+    "parameters": []
+  },
+  {
+    "name": "editor.CoastlineEditor.open",
+    "description": "CoastlineEditor open",
+    "parameters": [
+      {
+        "name": "featureId",
+        "type": "number | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.ColorPicker.open",
+    "description": "ColorPicker open",
+    "parameters": [
+      {
+        "name": "fill",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "callback",
+        "type": "(fill: string) => void",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.ColorPicker.close",
+    "description": "ColorPicker close",
+    "parameters": []
+  },
+  {
+    "name": "editor.ComparePrices.open",
+    "description": "ComparePrices open",
+    "parameters": [
+      {
+        "name": "goodId",
+        "type": "number | undefined",
+        "required": false
+      },
+      {
+        "name": "anchor",
+        "type": "string",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.ContextMenu.open",
+    "description": "ContextMenu open",
+    "parameters": [
+      {
+        "name": "event",
+        "type": "MouseEvent",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.ContextMenu.close",
+    "description": "ContextMenu close",
+    "parameters": []
+  },
+  {
+    "name": "editor.CsvUpload.update",
+    "description": "CsvUpload update",
+    "parameters": [
+      {
+        "name": "text",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "known",
+        "type": "readonly string[]",
+        "required": true
+      },
+      {
+        "name": "options",
+        "type": "UpdateOptions",
+        "required": true
+      },
+      {
+        "name": "update",
+        "type": "(id: number, row: CsvRow) => void",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.CulturesEditor.open",
+    "description": "CulturesEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.CulturesEditor.showHierarchy",
+    "description": "CulturesEditor showHierarchy",
+    "parameters": []
+  },
+  {
+    "name": "editor.DiplomacyEditor.open",
+    "description": "DiplomacyEditor open",
+    "parameters": [
+      {
+        "name": "state",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "editorOptions",
+        "type": "EditorOptions | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.DiplomacyEditor.close",
+    "description": "DiplomacyEditor close",
+    "parameters": []
+  },
+  {
+    "name": "editor.DevelopmentEditor.open",
+    "description": "DevelopmentEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.DevelopmentEditor.refreshNames",
+    "description": "DevelopmentEditor refreshNames",
+    "parameters": []
+  },
+  {
+    "name": "editor.DiplomacyOverview.open",
+    "description": "DiplomacyOverview open",
+    "parameters": []
+  },
+  {
+    "name": "editor.DiplomacyOverview.exportCsv",
+    "description": "DiplomacyOverview exportCsv",
+    "parameters": []
+  },
+  {
+    "name": "editor.DistributionEditor.open",
+    "description": "DistributionEditor open",
+    "parameters": [
+      {
+        "name": "onApply",
+        "type": "(distribution: string) => void",
+        "required": true
+      },
+      {
+        "name": "initialExpression",
+        "type": "string",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.EconomyOverview.open",
+    "description": "EconomyOverview open",
+    "parameters": [
+      {
+        "name": "kind",
+        "type": "Kind",
+        "required": true
+      },
+      {
+        "name": "id",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.ElevationProfile.open",
+    "description": "ElevationProfile open",
+    "parameters": [
+      {
+        "name": "cells",
+        "type": "number[]",
+        "required": true
+      },
+      {
+        "name": "routeLen",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "isRiver",
+        "type": "boolean",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.EmblemsEditor.open",
+    "description": "EmblemsEditor open",
+    "parameters": [
+      {
+        "name": "type",
+        "type": "EmblemType | undefined",
+        "required": false
+      },
+      {
+        "name": "id",
+        "type": "string | undefined",
+        "required": false
+      },
+      {
+        "name": "el",
+        "type": "EmblemEntity | undefined",
+        "required": false
+      },
+      {
+        "name": "target",
+        "type": "SVGElement | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.EmblemsEditor.openDefault",
+    "description": "EmblemsEditor openDefault",
+    "parameters": []
+  },
+  {
+    "name": "editor.ErasEditor.open",
+    "description": "ErasEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.GoodEditor.open",
+    "description": "GoodEditor open",
+    "parameters": [
+      {
+        "name": "editedGood",
+        "type": "Good | undefined",
+        "required": false
+      },
+      {
+        "name": "onUpdate",
+        "type": "(() => void) | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.GoodsEditor.open",
+    "description": "GoodsEditor open",
+    "parameters": [
+      {
+        "name": "goodId",
+        "type": "number | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.GoodsEditor.exportCsv",
+    "description": "GoodsEditor exportCsv",
+    "parameters": []
+  },
+  {
+    "name": "editor.FeaturesOverview.open",
+    "description": "FeaturesOverview open",
+    "parameters": []
+  },
+  {
+    "name": "editor.FeaturesOverview.refresh",
+    "description": "FeaturesOverview refresh",
+    "parameters": []
+  },
+  {
+    "name": "editor.HeightmapEditor.open",
+    "description": "HeightmapEditor open",
+    "parameters": [
+      {
+        "name": "options",
+        "type": "{ mode?: string | undefined; tool?: string | undefined; } | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.HeightmapEditor.redrawDrainage",
+    "description": "HeightmapEditor redrawDrainage",
+    "parameters": []
+  },
+  {
+    "name": "editor.HeightmapSelection.open",
+    "description": "HeightmapSelection open",
+    "parameters": []
+  },
+  {
+    "name": "editor.Assistant.open",
+    "description": "Assistant open",
+    "parameters": []
+  },
+  {
+    "name": "editor.Assistant.toggle",
+    "description": "Assistant toggle",
+    "parameters": []
+  },
+  {
+    "name": "editor.Assistant.ask",
+    "description": "Assistant ask",
+    "parameters": [
+      {
+        "name": "question",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.IconPicker.open",
+    "description": "IconPicker open",
+    "parameters": [
+      {
+        "name": "options",
+        "type": "IconPickerOptions",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.HierarchyTree.open",
+    "description": "HierarchyTree open",
+    "parameters": [
+      {
+        "name": "props",
+        "type": "OpenProps",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.IceEditor.open",
+    "description": "IceEditor open",
+    "parameters": [
+      {
+        "name": "element",
+        "type": "SVGElement",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.JourneyEditor.open",
+    "description": "JourneyEditor open",
+    "parameters": [
+      {
+        "name": "journeyId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.JourneysOverview.open",
+    "description": "JourneysOverview open",
+    "parameters": []
+  },
+  {
+    "name": "editor.LayersOrder.open",
+    "description": "LayersOrder open",
+    "parameters": []
+  },
+  {
+    "name": "editor.LabelsEditor.open",
+    "description": "LabelsEditor open",
+    "parameters": [
+      {
+        "name": "type",
+        "type": "\"state\" | \"province\" | \"burg\" | \"river\" | \"route\" | \"added\"",
+        "required": true
+      },
+      {
+        "name": "id",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.LabelsEditor.getLastSelectedGroup",
+    "description": "LabelsEditor getLastSelectedGroup",
+    "parameters": []
+  },
+  {
+    "name": "editor.LabelGroupsConfigurator.open",
+    "description": "LabelGroupsConfigurator open",
+    "parameters": []
+  },
+  {
+    "name": "editor.LabelCreator.toggle",
+    "description": "LabelCreator toggle",
+    "parameters": []
+  },
+  {
+    "name": "editor.LabelsOverview.open",
+    "description": "LabelsOverview open",
+    "parameters": [
+      {
+        "name": "group",
+        "type": "string",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.LakesEditor.open",
+    "description": "LakesEditor open",
+    "parameters": [
+      {
+        "name": "element",
+        "type": "SVGElement",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.LoreEditor.open",
+    "description": "LoreEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.LoreEditor.refresh",
+    "description": "LoreEditor refresh",
+    "parameters": []
+  },
+  {
+    "name": "editor.MarkersEditor.open",
+    "description": "MarkersEditor open",
+    "parameters": [
+      {
+        "name": "markerI",
+        "type": "number | undefined",
+        "required": false
+      },
+      {
+        "name": "target",
+        "type": "Element | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.MarkersSettings.open",
+    "description": "MarkersSettings open",
+    "parameters": []
+  },
+  {
+    "name": "editor.MarkerCreator.toggle",
+    "description": "MarkerCreator toggle",
+    "parameters": [
+      {
+        "name": "baseMarker",
+        "type": "Marker | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.MarkersInRadius.open",
+    "description": "MarkersInRadius open",
+    "parameters": [
+      {
+        "name": "marker",
+        "type": "Marker",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.MarkersOverview.open",
+    "description": "MarkersOverview open",
+    "parameters": []
+  },
+  {
+    "name": "editor.MarkersOverview.exportCsv",
+    "description": "MarkersOverview exportCsv",
+    "parameters": []
+  },
+  {
+    "name": "editor.MarketDealsOverview.open",
+    "description": "MarketDealsOverview open",
+    "parameters": [
+      {
+        "name": "marketId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.MarketOverview.open",
+    "description": "MarketOverview open",
+    "parameters": [
+      {
+        "name": "marketId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.MarketsOverview.open",
+    "description": "MarketsOverview open",
+    "parameters": []
+  },
+  {
+    "name": "editor.MarketsOverview.exportCsv",
+    "description": "MarketsOverview exportCsv",
+    "parameters": []
+  },
+  {
+    "name": "editor.MeasurersEditor.open",
+    "description": "MeasurersEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.MilitaryOverview.open",
+    "description": "MilitaryOverview open",
+    "parameters": []
+  },
+  {
+    "name": "editor.MilitaryOverview.exportCsv",
+    "description": "MilitaryOverview exportCsv",
+    "parameters": []
+  },
+  {
+    "name": "editor.Minimap.open",
+    "description": "Minimap open",
+    "parameters": []
+  },
+  {
+    "name": "editor.NameEditor.open",
+    "description": "NameEditor open",
+    "parameters": [
+      {
+        "name": "options",
+        "type": "NameEditorOptions",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.NameEditor.openPlace",
+    "description": "NameEditor openPlace",
+    "parameters": [
+      {
+        "name": "type",
+        "type": "PlaceType",
+        "required": true
+      },
+      {
+        "name": "id",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "options",
+        "type": "PlaceOptions",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.NamesbaseEditor.open",
+    "description": "NamesbaseEditor open",
+    "parameters": [
+      {
+        "name": "i",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.NamesbasesOverview.open",
+    "description": "NamesbasesOverview open",
+    "parameters": []
+  },
+  {
+    "name": "editor.NamesbasesOverview.refresh",
+    "description": "NamesbasesOverview refresh",
+    "parameters": []
+  },
+  {
+    "name": "editor.NotesEditor.open",
+    "description": "NotesEditor open",
+    "parameters": [
+      {
+        "name": "ref",
+        "type": "EntityRef | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.NotesEditor.exportCsv",
+    "description": "NotesEditor exportCsv",
+    "parameters": []
+  },
+  {
+    "name": "editor.NotesEditor.current",
+    "description": "NotesEditor current",
+    "parameters": []
+  },
+  {
+    "name": "editor.NotesEditor.refresh",
+    "description": "NotesEditor refresh",
+    "parameters": []
+  },
+  {
+    "name": "editor.NotesEditor.getSelectionHtml",
+    "description": "NotesEditor getSelectionHtml",
+    "parameters": []
+  },
+  {
+    "name": "editor.Omnibar.open",
+    "description": "Omnibar open",
+    "parameters": []
+  },
+  {
+    "name": "editor.Omnibar.close",
+    "description": "Close the palette, restoring the focus it took when asked to",
+    "parameters": []
+  },
+  {
+    "name": "editor.PaintEditor.open",
+    "description": "PaintEditor open",
+    "parameters": [
+      {
+        "name": "config",
+        "type": "OpenPaintEditorOptions",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.ProductionChains.open",
+    "description": "ProductionChains open",
+    "parameters": []
+  },
+  {
+    "name": "editor.BurgEconomyOverview.open",
+    "description": "BurgEconomyOverview open",
+    "parameters": [
+      {
+        "name": "burgId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.ProvincesEditor.open",
+    "description": "ProvincesEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.ProvincesEditor.showChart",
+    "description": "ProvincesEditor showChart",
+    "parameters": []
+  },
+  {
+    "name": "editor.ProvincesRegeneration.open",
+    "description": "ProvincesRegeneration open",
+    "parameters": []
+  },
+  {
+    "name": "editor.RegimentEditor.open",
+    "description": "RegimentEditor open",
+    "parameters": [
+      {
+        "name": "selector",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.RegimentsOverview.open",
+    "description": "RegimentsOverview open",
+    "parameters": [
+      {
+        "name": "state",
+        "type": "number | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.RegimentsOverview.exportCsv",
+    "description": "RegimentsOverview exportCsv",
+    "parameters": []
+  },
+  {
+    "name": "editor.ReliefEditor.open",
+    "description": "ReliefEditor open",
+    "parameters": [
+      {
+        "name": "element",
+        "type": "SVGElement",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.ReliefRulesEditor.open",
+    "description": "ReliefRulesEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.ReligionsEditor.open",
+    "description": "ReligionsEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.ReligionsEditor.showHierarchy",
+    "description": "ReligionsEditor showHierarchy",
+    "parameters": []
+  },
+  {
+    "name": "editor.RiverCreator.open",
+    "description": "RiverCreator open",
+    "parameters": []
+  },
+  {
+    "name": "editor.RiverAutoCreator.toggle",
+    "description": "RiverAutoCreator toggle",
+    "parameters": []
+  },
+  {
+    "name": "editor.RiverEditor.open",
+    "description": "RiverEditor open",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.RiverGroupsEditor.open",
+    "description": "RiverGroupsEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.RiversOverview.open",
+    "description": "RiversOverview open",
+    "parameters": []
+  },
+  {
+    "name": "editor.RouteCreator.open",
+    "description": "RouteCreator open",
+    "parameters": [
+      {
+        "name": "defaultGroup",
+        "type": "string | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.RouteEditor.open",
+    "description": "RouteEditor open",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.RouteGroupsEditor.open",
+    "description": "RouteGroupsEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.RoutesOverview.open",
+    "description": "RoutesOverview open",
+    "parameters": []
+  },
+  {
+    "name": "editor.StabilityOverview.open",
+    "description": "StabilityOverview open",
+    "parameters": [
+      {
+        "name": "stateId",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.StateBudgetEditor.open",
+    "description": "StateBudgetEditor open",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "onApply",
+        "type": "(() => void) | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.StatesEditor.open",
+    "description": "StatesEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.StatesEditor.showChart",
+    "description": "StatesEditor showChart",
+    "parameters": []
+  },
+  {
+    "name": "editor.StatesEditor.refresh",
+    "description": "StatesEditor refresh",
+    "parameters": []
+  },
+  {
+    "name": "editor.StyleEditor.open",
+    "description": "Show the editor for an element (and a group); with no arguments, whatever is selected",
+    "parameters": [
+      {
+        "name": "element",
+        "type": "string | undefined",
+        "required": false
+      },
+      {
+        "name": "group",
+        "type": "string | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.StyleEditor.refresh",
+    "description": "Re-render the current selection from the store, e.g. after a preset change",
+    "parameters": [
+      {
+        "name": "reloadBaseline",
+        "type": "boolean",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.StyleEditor.close",
+    "description": "Empty the form and drop what the controls and the tab opened; called when the tab is left",
+    "parameters": []
+  },
+  {
+    "name": "editor.StylePresetsEditor.requestChange",
+    "description": "StylePresetsEditor requestChange",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.StylePresetsEditor.change",
+    "description": "StylePresetsEditor change",
+    "parameters": [
+      {
+        "name": "desired",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.StylePresetsEditor.openSaver",
+    "description": "StylePresetsEditor openSaver",
+    "parameters": []
+  },
+  {
+    "name": "editor.StylePresetsEditor.remove",
+    "description": "StylePresetsEditor remove",
+    "parameters": [
+      {
+        "name": "name",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.SubmapTool.open",
+    "description": "SubmapTool open",
+    "parameters": []
+  },
+  {
+    "name": "editor.TemperatureGraph.open",
+    "description": "TemperatureGraph open",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.TradeAnimationEditor.open",
+    "description": "TradeAnimationEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.TradeDetails.open",
+    "description": "TradeDetails open",
+    "parameters": [
+      {
+        "name": "deal",
+        "type": "Deal",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.WrapTool.open",
+    "description": "WrapTool open",
+    "parameters": []
+  },
+  {
+    "name": "editor.TransformTool.open",
+    "description": "TransformTool open",
+    "parameters": []
+  },
+  {
+    "name": "editor.TransportEditor.open",
+    "description": "TransportEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.UnitsEditor.open",
+    "description": "UnitsEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.View3d.open",
+    "description": "View3d open",
+    "parameters": [
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.View3d.enterStandard",
+    "description": "View3d enterStandard",
+    "parameters": []
+  },
+  {
+    "name": "editor.View3d.toggleOptions",
+    "description": "View3d toggleOptions",
+    "parameters": []
+  },
+  {
+    "name": "editor.View3d.redraw",
+    "description": "View3d redraw",
+    "parameters": []
+  },
+  {
+    "name": "editor.View3d.update",
+    "description": "View3d update",
+    "parameters": []
+  },
+  {
+    "name": "editor.View3d.isOn",
+    "description": "View3d isOn",
+    "parameters": []
+  },
+  {
+    "name": "editor.View3d.isCached",
+    "description": "View3d isCached",
+    "parameters": [
+      {
+        "name": "key",
+        "type": "string | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "editor.View3d.heightAt",
+    "description": "View3d heightAt",
+    "parameters": [
+      {
+        "name": "x",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "y",
+        "type": "number",
+        "required": true
+      },
+      {
+        "name": "scale",
+        "type": "number",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "editor.WorldConfigurator.open",
+    "description": "WorldConfigurator open",
+    "parameters": []
+  },
+  {
+    "name": "editor.ZonesEditor.open",
+    "description": "ZonesEditor open",
+    "parameters": []
+  },
+  {
+    "name": "editor.ZonesEditor.exportCsv",
+    "description": "ZonesEditor exportCsv",
+    "parameters": []
+  },
+  {
+    "name": "service.AppOffer.open",
+    "description": "AppOffer open",
+    "parameters": []
+  },
+  {
+    "name": "service.BrowserSaves.list",
+    "description": "BrowserSaves list",
+    "parameters": []
+  },
+  {
+    "name": "service.BrowserSaves.latest",
+    "description": "BrowserSaves latest",
+    "parameters": []
+  },
+  {
+    "name": "service.BrowserSaves.writeQuick",
+    "description": "BrowserSaves writeQuick",
+    "parameters": [
+      {
+        "name": "snapshot",
+        "type": "MapSnapshot",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "service.BrowserSaves.writeAuto",
+    "description": "BrowserSaves writeAuto",
+    "parameters": [
+      {
+        "name": "snapshot",
+        "type": "MapSnapshot",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "service.BrowserSaves.read",
+    "description": "BrowserSaves read",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "service.BrowserSaves.remove",
+    "description": "BrowserSaves remove",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "service.BrowserSaves.download",
+    "description": "BrowserSaves download",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "service.Cloud.save",
+    "description": "Cloud save",
+    "parameters": [
+      {
+        "name": "fileName",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "contents",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "service.Cloud.load",
+    "description": "Cloud load",
+    "parameters": [
+      {
+        "name": "path",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "service.Cloud.getLink",
+    "description": "Cloud getLink",
+    "parameters": [
+      {
+        "name": "path",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "service.Cloud.list",
+    "description": "Cloud list",
+    "parameters": []
+  },
+  {
+    "name": "service.Cloud.connect",
+    "description": "Cloud connect",
+    "parameters": []
+  },
+  {
+    "name": "service.Cloud.isConnected",
+    "description": "Cloud isConnected",
+    "parameters": []
+  },
+  {
+    "name": "service.ExportJson.exportToJson",
+    "description": "ExportJson exportToJson",
+    "parameters": [
+      {
+        "name": "type",
+        "type": "ExportJsonType",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "service.ExportMap.exportToSvg",
+    "description": "ExportMap exportToSvg",
+    "parameters": []
+  },
+  {
+    "name": "service.ExportMap.exportToPng",
+    "description": "ExportMap exportToPng",
+    "parameters": []
+  },
+  {
+    "name": "service.ExportMap.exportToJpeg",
+    "description": "ExportMap exportToJpeg",
+    "parameters": []
+  },
+  {
+    "name": "service.ExportMap.exportToPngTiles",
+    "description": "ExportMap exportToPngTiles",
+    "parameters": []
+  },
+  {
+    "name": "service.ExportMap.getMapURL",
+    "description": "ExportMap getMapURL",
+    "parameters": [
+      {
+        "name": "type",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "config",
+        "type": "GetMapURLOptions",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "service.ExportMap.getRegionImage",
+    "description": "ExportMap getRegionImage",
+    "parameters": [
+      {
+        "name": "region",
+        "type": "Region",
+        "required": true
+      },
+      {
+        "name": "scale",
+        "type": "number",
+        "required": false
+      },
+      {
+        "name": "type",
+        "type": "\"image/png\" | \"image/jpeg\"",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "service.ExportMap.saveGeoJsonCells",
+    "description": "ExportMap saveGeoJsonCells",
+    "parameters": []
+  },
+  {
+    "name": "service.ExportMap.saveGeoJsonRoutes",
+    "description": "ExportMap saveGeoJsonRoutes",
+    "parameters": []
+  },
+  {
+    "name": "service.ExportMap.saveGeoJsonRivers",
+    "description": "ExportMap saveGeoJsonRivers",
+    "parameters": []
+  },
+  {
+    "name": "service.ExportMap.saveGeoJsonMarkers",
+    "description": "ExportMap saveGeoJsonMarkers",
+    "parameters": []
+  },
+  {
+    "name": "service.ExportMap.saveGeoJsonZones",
+    "description": "ExportMap saveGeoJsonZones",
+    "parameters": []
+  },
+  {
+    "name": "service.Load.quickLoad",
+    "description": "Load quickLoad",
+    "parameters": []
+  },
+  {
+    "name": "service.Load.loadFromBrowser",
+    "description": "Load loadFromBrowser",
+    "parameters": [
+      {
+        "name": "id",
+        "type": "string",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "service.Load.loadFromDropbox",
+    "description": "Load loadFromDropbox",
+    "parameters": []
+  },
+  {
+    "name": "service.Load.createSharableDropboxLink",
+    "description": "Load createSharableDropboxLink",
+    "parameters": []
+  },
+  {
+    "name": "service.Load.loadMapFromURL",
+    "description": "Load loadMapFromURL",
+    "parameters": [
+      {
+        "name": "maplink",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "random",
+        "type": "boolean | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "service.Load.showUploadErrorMessage",
+    "description": "Load showUploadErrorMessage",
+    "parameters": [
+      {
+        "name": "error",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "maplink",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "random",
+        "type": "boolean | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "service.Load.uploadMap",
+    "description": "Load uploadMap",
+    "parameters": [
+      {
+        "name": "file",
+        "type": "Blob",
+        "required": true
+      },
+      {
+        "name": "callback",
+        "type": "(() => void) | undefined",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "service.ReleaseNotes.open",
+    "description": "ReleaseNotes open",
+    "parameters": [
+      {
+        "name": "options",
+        "type": "{ afterUpdate?: boolean | undefined; }",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "service.Save.toStorage",
+    "description": "Save toStorage",
+    "parameters": []
+  },
+  {
+    "name": "service.Save.toMachine",
+    "description": "Save toMachine",
+    "parameters": [
+      {
+        "name": "overwrite",
+        "type": "boolean",
+        "required": false
+      },
+      {
+        "name": "viewOnly",
+        "type": "boolean",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "service.Save.toDropbox",
+    "description": "Save toDropbox",
+    "parameters": [
+      {
+        "name": "viewOnly",
+        "type": "boolean",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "service.Save.prepareMapData",
+    "description": "Save prepareMapData",
+    "parameters": [
+      {
+        "name": "viewOnly",
+        "type": "boolean",
+        "required": false
+      }
+    ]
+  },
+  {
+    "name": "service.Save.writeToStorage",
+    "description": "Save writeToStorage",
+    "parameters": [
+      {
+        "name": "mapData",
+        "type": "string",
+        "required": true
+      },
+      {
+        "name": "kind",
+        "type": "\"quick\" | \"auto\"",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "service.UiTour.start",
+    "description": "UiTour start",
+    "parameters": []
+  }
+]
